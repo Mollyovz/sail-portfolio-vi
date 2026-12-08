@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sail — Hồ sơ thiết kế cá nhân</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <!-- Tất cả font đều hỗ trợ tiếng Việt (subset vietnamese) -->
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500;600&family=Playfair+Display:wght@700;800;900&family=Archivo:wght@500;800;900&family=Cormorant+Garamond:wght@400;500;600&family=Josefin+Sans:wght@300;400&family=Dancing+Script:wght@500&family=Noto+Serif:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- ============ ĐIỀU HƯỚNG CHUNG (ẩn ở trang mở đầu) ============ -->
+  <header class="topbar">
+    <a class="back-link" href="#/" data-back>Quay lại</a>
+    <nav class="grid-nav">
+      <div class="grid-nav__row grid-nav__brand">
+        <span>S</span><span>A</span><span>I</span><span>L</span><span class="end">Design</span>
+      </div>
+      <div class="grid-nav__row grid-nav__links">
+        <a href="#/about" data-nav="about">Giới thiệu</a>
+        <div class="has-drop">
+          <a href="#/works" data-nav="works">Tác phẩm <span class="dots">···</span></a>
+          <ul class="drop">
+            <li><a href="#/works?c=brand">Thiết kế thương hiệu</a></li>
+            <li><a href="#/works?c=product">Thiết kế sản phẩm</a></li>
+            <li><a href="#/works?c=ip">Thiết kế nhân vật IP</a></li>
+            <li><a href="#/works?c=web">Thiết kế web</a></li>
+          </ul>
+        </div>
+        <a href="#/contact" data-nav="contact">Liên hệ</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="app">
+
+    <!-- ============ 1. MỞ ĐẦU: TẢI TRANG + MÁY IN ============ -->
+    <section class="view view--intro" data-view="intro">
+      <div class="loader">
+        <div class="loader__title">Sail / Hồ sơ</div>
+        <div class="loader__bar"><i></i></div>
+      </div>
+
+      <div class="printer-stage">
+        <div class="printer">
+          <img src="assets/printer.jpg" alt="Máy in kim cổ điển" />
+        </div>
+        <div class="paper-wrap">
+          <div class="paper receipt receipt--intro">
+            <div class="receipt__head">HỒ SƠ CÁ NHÂN</div>
+            <div class="receipt__photo"><img src="assets/portrait.jpg" alt="Chân dung Sail" /></div>
+            <div class="receipt__name">Sail</div>
+            <p class="receipt__desc">Tiếp thị thị giác cho sản phẩm<br />&amp; thương hiệu. Kết nối chiến lược,<br />sản phẩm và biểu đạt thị giác.</p>
+            <a class="receipt__cta" href="#/archive">Vào kho lưu trữ →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 2. KHO LƯU TRỮ: BÌA HỒ SƠ → SỔ CÒNG ============ -->
+    <section class="view view--archive" data-view="archive">
+      <div class="book-scene">
+        <div class="book" id="book">
+          <!-- nửa phải: mặt sau bìa, còng, giấy, thẻ dịch vụ -->
+          <div class="book__back">
+            <div class="rings"><i></i><i></i><i></i><i></i></div>
+
+            <div class="sheet">
+              <div class="sheet__name">Sail</div>
+              <div class="sheet__sub">HỒ SƠ CÁ NHÂN / Khinh Chu</div>
+              <table class="sheet__table">
+                <tr><td colspan="2" class="lbl">Bản lý lịch</td></tr>
+                <tr><td><small>Tên</small>Sail / Khinh Chu</td><td><small>Thực hành</small>Tiếp thị thị giác</td></tr>
+                <tr><td colspan="2"><small>Lĩnh vực</small>Sản phẩm &amp; thương hiệu</td></tr>
+                <tr><td colspan="2">Nhận diện · bao bì và ứng dụng số<br /><span class="muted">Hệ thống nhận diện, bao bì và các điểm chạm kỹ thuật số</span></td></tr>
+                <tr><td colspan="2" class="tall">Lấy sản phẩm và thị giác thương hiệu làm cốt lõi,<br />kết nối chiến lược kinh doanh với biểu đạt thị trường.</td></tr>
+              </table>
+              <div class="sheet__foot">SAIL · HỒ SƠ CÁ NHÂN</div>
+            </div>
+
+            <a class="clip-card clip-card--book" href="#/about" title="Xem giới thiệu">
+              <svg class="paperclip" viewBox="0 0 60 120"><path d="M38 20 V92 a14 14 0 0 1 -28 0 V30 a9 9 0 0 1 18 0 V86" fill="none" stroke="#8d8d8d" stroke-width="4" stroke-linecap="round"/></svg>
+              <div class="clip-card__photo"><img src="assets/portrait.jpg" alt="" /></div>
+              <div class="clip-card__meta"><b>Sail</b><span>Tiếp thị thị giác<br/>sản phẩm &amp; thương hiệu</span></div>
+              <p class="clip-card__txt">Tôi làm nhận diện thị giác, bao bì và ứng dụng số cho sản phẩm và thương hiệu.</p>
+            </a>
+
+            <div class="tag">
+              <div class="tag__holes"><i></i><i></i><i></i></div>
+              <div class="tag__title">(DỊCH VỤ)</div>
+              <div class="tag__mini">[ Dịch vụ cung cấp ]</div>
+              <div class="tag__ready">SẴN SÀNG<br />KHI BẠN CẦN.</div>
+              <div class="tag__perf"></div>
+              <a href="#/works?c=brand" class="tag__item"><b>Thiết kế</b>thương hiệu</a>
+              <div class="tag__perf"></div>
+              <a href="#/works?c=product" class="tag__item"><b>Thiết kế</b>sản phẩm</a>
+              <div class="tag__perf"></div>
+              <a href="#/works?c=ip" class="tag__item"><b>Thiết kế</b>nhân vật IP</a>
+              <div class="tag__perf"></div>
+              <a href="#/works?c=web" class="tag__item"><b>Thiết kế</b>web</a>
+            </div>
+          </div>
+
+          <!-- bìa: mặt trước = nhãn hồ sơ, mặt sau = phương pháp thiết kế -->
+          <div class="book__cover" id="cover">
+            <div class="face face--front">
+              <div class="hook"></div>
+              <div class="cover__from">Từ kho lưu trữ<br />“Sail”.</div>
+              <div class="label">
+                <div class="label__title">Hồ Sơ Thiết Kế<br />Cá Nhân</div>
+                <div class="label__sub">Lưu trữ thiết kế cá nhân</div>
+                <div class="label__row"><span><b>Tác giả</b><small>Người lập</small></span><span>Khinh Chu / <em class="sign">Sail</em></span></div>
+                <div class="label__row"><span><b>Số hiệu</b><small>Mã tệp</small></span><span>001</span></div>
+              </div>
+            </div>
+            <div class="face face--back">
+              <div class="method__title">Phương Pháp<br />Thiết Kế</div>
+              <div class="method__sub">Cách tôi làm việc</div>
+              <ul class="method__list">
+                <li><span><b>Chiến lược sản phẩm</b><small>Định hướng</small></span><em>Tìm ra lý do để khách hàng chọn mua</em></li>
+                <li><span><b>Tiếp thị thương hiệu</b><small>Truyền thông</small></span><em>Biến giá trị sản phẩm thành tiếng nói thương hiệu</em></li>
+                <li><span><b>Triển khai thị giác</b><small>Thực thi</small></span><em>Xuyên suốt bao bì và mọi điểm chạm số</em></li>
+              </ul>
+              <div class="method__foot">Thương hiệu /<br />Nghiên cứu ấn phẩm</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hint" id="bookHint">Nhấn vào bìa để mở hồ sơ</div>
+    </section>
+
+    <!-- ============ 3. GIỚI THIỆU ============ -->
+    <section class="view view--about" data-view="about">
+      <div class="about">
+        <div class="about__col about__col--left">
+          <div class="pt"><b>Thấu hiểu khách hàng</b><i></i><small>Insight người tiêu dùng</small></div>
+          <div class="pt"><b>Định vị sản phẩm</b><i></i><small>Vị thế trên thị trường</small></div>
+          <div class="pt"><b>Nhận diện thị giác</b><i></i><small>Hệ thống hình ảnh</small></div>
+        </div>
+        <div class="clip-card clip-card--about">
+          <svg class="paperclip" viewBox="0 0 60 120"><path d="M38 20 V92 a14 14 0 0 1 -28 0 V30 a9 9 0 0 1 18 0 V86" fill="none" stroke="#8d8d8d" stroke-width="4" stroke-linecap="round"/></svg>
+          <div class="clip-card__photo"><img src="assets/portrait.jpg" alt="Chân dung Sail" /></div>
+          <div class="clip-card__meta"><b>Sail</b><span>Tiếp thị thị giác<br/>sản phẩm &amp; thương hiệu</span></div>
+          <p class="clip-card__txt">Tôi làm nhận diện thị giác, bao bì và ứng dụng số cho sản phẩm và thương hiệu.</p>
+        </div>
+        <div class="about__col about__col--right">
+          <div class="pt"><small>Chiến lược thương hiệu</small><i></i><b>Chiến lược</b></div>
+          <div class="pt"><small>Thông điệp thương hiệu</small><i></i><b>Truyền thông</b></div>
+          <div class="pt"><small>Ứng dụng thiết kế</small><i></i><b>Ứng dụng</b></div>
+        </div>
+      </div>
+      <div class="about__title">
+        <h2>Chuyên gia tăng trưởng thị giác thương hiệu</h2>
+        <p>Giám đốc tiếp thị thương hiệu TMĐT hàng đầu · 5 năm</p>
+      </div>
+    </section>
+
+    <!-- ============ 4. DANH MỤC TÁC PHẨM ============ -->
+    <section class="view view--works" data-view="works">
+      <div class="works-grid" id="worksGrid"></div>
+      <footer class="works-foot">
+        <h1>Tác phẩm.</h1>
+        <div class="works-foot__mid"><b>SAIL / DANH MỤC TÁC PHẨM</b><span id="worksFilterLabel">Các thiết kế tuyển chọn</span></div>
+        <div class="works-foot__right">Tuyển tập nhận diện thương hiệu, ấn phẩm in và ứng dụng.</div>
+      </footer>
+    </section>
+
+    <!-- ============ 5. CHI TIẾT DỰ ÁN ============ -->
+    <section class="view view--project" data-view="project">
+      <div class="project">
+        <aside class="project__side" id="projectSide" title="Nhấn để phóng to"></aside>
+        <div class="project__main" id="projectMain"></div>
+      </div>
+    </section>
+
+    <!-- ============ 6. LIÊN HỆ ============ -->
+    <section class="view view--contact" data-view="contact">
+      <div class="printer-stage printer-stage--contact">
+        <div class="printer">
+          <img src="assets/printer.jpg" alt="Máy in kim cổ điển" />
+        </div>
+        <div class="paper-wrap">
+          <div class="paper receipt receipt--contact">
+            <div class="rc__logo">SAIL</div>
+            <div class="rc__logo-sub">LƯU TRỮ THIẾT KẾ CÁ NHÂN</div>
+            <div class="rc__dash"></div>
+            <svg class="rc__phone" viewBox="0 0 64 48" aria-hidden="true">
+              <path d="M6 16c0-6 12-10 26-10s26 4 26 10v4h-12v-5c-4-1-9-2-14-2s-10 1-14 2v5H6z" fill="#2a2a2a"/>
+              <path d="M18 20h28l8 22H10z" fill="#2a2a2a"/>
+              <circle cx="32" cy="31" r="8" fill="#e9e7e2"/>
+              <circle cx="32" cy="31" r="3" fill="#2a2a2a"/>
+              <g fill="#2a2a2a"><circle cx="32" cy="25.5" r="1.3"/><circle cx="37" cy="28" r="1.3"/><circle cx="37" cy="34" r="1.3"/><circle cx="32" cy="36.5" r="1.3"/><circle cx="27" cy="34" r="1.3"/><circle cx="27" cy="28" r="1.3"/></g>
+            </svg>
+            <div class="rc__line">Nhà thiết kế / Designer · Sail</div>
+            <div class="rc__item"><span>01 EMAIL</span><b>sail@example.com</b></div>
+            <div class="rc__item"><span>02 ĐIỆN THOẠI</span><b>+84 9XX XXX XXX</b></div>
+            <div class="rc__dash"></div>
+            <div class="rc__row"><span>LIÊN HỆ</span><span>03 KÊNH</span></div>
+            <div class="rc__channels"><a href="#">♪ TikTok</a><a href="#">ⓕ Facebook</a><a href="#">Ⓩ Zalo</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Hộp phóng to (lightbox) -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <button class="modal__close" aria-label="Đóng">×</button>
+    <div class="modal__body" id="modalBody"></div>
+  </div>
+  <!-- Kính lúp khi rê chuột lên ảnh -->
+  <div class="lens" id="lens" aria-hidden="true"></div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
